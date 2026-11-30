@@ -208,7 +208,7 @@ repositories {
 dependencies {
     implementation fileTree(include: ['*.jar'], dir: 'libs')
     
-        implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.7.4'
+        implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0'
     
     // Live wallpaper: serves the bundled site to its WebView, and checks notification access.
     implementation 'androidx.webkit:webkit:1.12.1'
