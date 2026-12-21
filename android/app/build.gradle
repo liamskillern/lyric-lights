@@ -212,7 +212,7 @@ dependencies {
     
     // Live wallpaper: serves the bundled site to its WebView, and checks notification access.
     implementation 'androidx.webkit:webkit:1.12.1'
-    implementation 'androidx.core:core:1.13.1'
+    implementation 'androidx.core:core:1.20.0'
 }
 
 // ---------- Live wallpaper: bundle the website ----------
